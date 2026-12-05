@@ -1,0 +1,11 @@
+{
+  "name": "aiem-sample-todo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Small to-do library used to evaluate AIEM agent runs (MA-10).",
+  "main": "src/todo.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
